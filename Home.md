@@ -1,1 +1,1 @@
-Welcome to the fastvm wiki!
+[how to ](https://bbs.pediy.com/thread-260626.htm)
